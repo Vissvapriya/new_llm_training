@@ -19,7 +19,7 @@ model = SentenceTransformer('all-MiniLM-L6-v2')
 chunk_embeddings = model.encode(texts)
 
 # User query
-query = "What is the purpose of the student self-assessment checklist?"
+query =input("Enter your query: ")
 
 # Query embedding
 query_embedding = model.encode(query)
