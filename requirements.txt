@@ -1,6 +1,22 @@
+
+# Data processing
 numpy
 pandas
+
+# Machine Learning
 scikit-learn
+
+# Embeddings
+sentence-transformers
+
+# Google Generative AI
 google-genai
 
-sentence_transformers
+# LangChain
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+
+# PDF processing
+pypdf
